@@ -1,0 +1,79 @@
+{
+ "book": "finn-the-little-firefly-2026-11-29",
+ "page": 1,
+ "score": 65,
+ "stars": 1,
+ "heard": "Thing is a little firefight, he dips in a garden.  He is slightly small but bright.",
+ "marks": [
+  {
+   "w": "finn",
+   "ok": false
+  },
+  {
+   "w": "is",
+   "ok": true
+  },
+  {
+   "w": "a",
+   "ok": true
+  },
+  {
+   "w": "little",
+   "ok": true
+  },
+  {
+   "w": "firefly",
+   "ok": false
+  },
+  {
+   "w": "he",
+   "ok": true
+  },
+  {
+   "w": "lives",
+   "ok": false
+  },
+  {
+   "w": "in",
+   "ok": true
+  },
+  {
+   "w": "a",
+   "ok": true
+  },
+  {
+   "w": "green",
+   "ok": false
+  },
+  {
+   "w": "garden",
+   "ok": true
+  },
+  {
+   "w": "his",
+   "ok": false
+  },
+  {
+   "w": "light",
+   "ok": false
+  },
+  {
+   "w": "is",
+   "ok": true
+  },
+  {
+   "w": "small",
+   "ok": true
+  },
+  {
+   "w": "but",
+   "ok": true
+  },
+  {
+   "w": "bright",
+   "ok": true
+  }
+ ],
+ "target": "Finn is a little firefly. He lives in a green garden. His light is small but bright.",
+ "ts": 1796164770155
+}
