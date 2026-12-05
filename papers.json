@@ -1,6 +1,15 @@
 {
  "papers": [
   {
+   "id": "unit5-at-weekends-practice1",
+   "title": "Unit 5 At weekends",
+   "zh": "错题同类练习 · 周末活动",
+   "badge": "练",
+   "date": "2026-12-05",
+   "path": "papers/unit5-at-weekends-practice1.html",
+   "ver": 1
+  },
+  {
    "id": "unit5-at-weekends-paper",
    "title": "Unit 5 At weekends",
    "zh": "单元测试卷 · 周末活动",
