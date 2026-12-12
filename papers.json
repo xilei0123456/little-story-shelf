@@ -1,94 +1,103 @@
 {
- "papers": [
-  {
-   "id": "unit6-getting-along-with-others-practice1",
-   "title": "Unit 6 Getting along with others",
-   "zh": "错题同类练习 · 阅读主旨与标题",
-   "badge": "练",
-   "date": "2026-12-12",
-   "path": "papers/unit6-getting-along-with-others-practice1.html",
-   "ver": 1
-  },
-  {
-   "id": "unit6-getting-along-with-others-paper",
-   "title": "Unit 6 Getting along with others",
-   "zh": "单元测试卷 · 与人相处",
-   "badge": "U6",
-   "date": "2026-12-07",
-   "path": "papers/unit6-getting-along-with-others-quiz-paper.html",
-   "ver": 1
-  },
-  {
-   "id": "unit5-at-weekends-practice1",
-   "title": "Unit 5 At weekends",
-   "zh": "错题同类练习 · 周末活动",
-   "badge": "练",
-   "date": "2026-12-05",
-   "path": "papers/unit5-at-weekends-practice1.html",
-   "ver": 1
-  },
-  {
-   "id": "unit5-at-weekends-paper",
-   "title": "Unit 5 At weekends",
-   "zh": "单元测试卷 · 周末活动",
-   "badge": "U5",
-   "date": "2026-11-20",
-   "path": "papers/unit5-at-weekends-quiz-paper.html",
-   "ver": 2
-  },
-  {
-   "id": "unit4-safety-first-practice1",
-   "title": "Unit 4 Safety first",
-   "zh": "错题同类练习 · 安全第一",
-   "badge": "练",
-   "date": "2026-11-17",
-   "path": "papers/unit4-safety-first-practice1.html",
-   "ver": 1
-  },
-  {
-   "id": "unit1-good-habits-practice1",
-   "title": "Unit 1 Good habits",
-   "zh": "错题同类练习 · 好习惯",
-   "badge": "练",
-   "date": "2026-11-08",
-   "path": "papers/unit1-good-habits-practice1.html",
-   "ver": 1
-  },
-  {
-   "id": "unit4-safety-first-paper",
-   "title": "Unit 4 Safety first",
-   "zh": "单元测试卷 · 安全第一",
-   "badge": "U4",
-   "date": "2026-10-25",
-   "path": "papers/unit4-keeping-safe-quiz-paper.html",
-   "ver": 5
-  },
-  {
-   "id": "unit3-hobbies-paper",
-   "title": "Unit 3 Hobbies",
-   "zh": "单元测试卷 · 兴趣爱好",
-   "badge": "U3",
-   "date": "2026-10-18",
-   "path": "papers/unit3-hobbies-quiz-paper.html",
-   "ver": 5
-  },
-  {
-   "id": "unit2-i-feel-good-paper",
-   "title": "Unit 2 I feel good",
-   "zh": "单元测试卷 · 感觉真好",
-   "badge": "U2",
-   "date": "2026-11-05",
-   "path": "papers/unit2-i-feel-good-quiz-paper.html",
-   "ver": 4
-  },
-  {
-   "id": "unit1-good-habits-paper",
-   "title": "Unit 1 Good habits",
-   "zh": "单元测试卷 · 好习惯",
-   "badge": "U1",
-   "date": "2026-11-05",
-   "path": "papers/unit1-good-habits-quiz-paper.html",
-   "ver": 4
-  }
- ]
+  "papers": [
+    {
+      "id": "unit7-shopping-smart-paper",
+      "title": "Unit 7 Shopping smart",
+      "zh": "单元测试卷 · 聪明购物",
+      "badge": "U7",
+      "date": "2026-12-12",
+      "path": "papers/unit7-shopping-smart-quiz-paper.html",
+      "ver": 1
+    },
+    {
+      "id": "unit6-getting-along-with-others-practice1",
+      "title": "Unit 6 Getting along with others",
+      "zh": "错题同类练习 · 阅读主旨与标题",
+      "badge": "练",
+      "date": "2026-12-12",
+      "path": "papers/unit6-getting-along-with-others-practice1.html",
+      "ver": 1
+    },
+    {
+      "id": "unit6-getting-along-with-others-paper",
+      "title": "Unit 6 Getting along with others",
+      "zh": "单元测试卷 · 与人相处",
+      "badge": "U6",
+      "date": "2026-12-07",
+      "path": "papers/unit6-getting-along-with-others-quiz-paper.html",
+      "ver": 1
+    },
+    {
+      "id": "unit5-at-weekends-practice1",
+      "title": "Unit 5 At weekends",
+      "zh": "错题同类练习 · 周末活动",
+      "badge": "练",
+      "date": "2026-12-05",
+      "path": "papers/unit5-at-weekends-practice1.html",
+      "ver": 1
+    },
+    {
+      "id": "unit5-at-weekends-paper",
+      "title": "Unit 5 At weekends",
+      "zh": "单元测试卷 · 周末活动",
+      "badge": "U5",
+      "date": "2026-11-20",
+      "path": "papers/unit5-at-weekends-quiz-paper.html",
+      "ver": 2
+    },
+    {
+      "id": "unit4-safety-first-practice1",
+      "title": "Unit 4 Safety first",
+      "zh": "错题同类练习 · 安全第一",
+      "badge": "练",
+      "date": "2026-11-17",
+      "path": "papers/unit4-safety-first-practice1.html",
+      "ver": 1
+    },
+    {
+      "id": "unit1-good-habits-practice1",
+      "title": "Unit 1 Good habits",
+      "zh": "错题同类练习 · 好习惯",
+      "badge": "练",
+      "date": "2026-11-08",
+      "path": "papers/unit1-good-habits-practice1.html",
+      "ver": 1
+    },
+    {
+      "id": "unit4-safety-first-paper",
+      "title": "Unit 4 Safety first",
+      "zh": "单元测试卷 · 安全第一",
+      "badge": "U4",
+      "date": "2026-10-25",
+      "path": "papers/unit4-keeping-safe-quiz-paper.html",
+      "ver": 5
+    },
+    {
+      "id": "unit3-hobbies-paper",
+      "title": "Unit 3 Hobbies",
+      "zh": "单元测试卷 · 兴趣爱好",
+      "badge": "U3",
+      "date": "2026-10-18",
+      "path": "papers/unit3-hobbies-quiz-paper.html",
+      "ver": 5
+    },
+    {
+      "id": "unit2-i-feel-good-paper",
+      "title": "Unit 2 I feel good",
+      "zh": "单元测试卷 · 感觉真好",
+      "badge": "U2",
+      "date": "2026-11-05",
+      "path": "papers/unit2-i-feel-good-quiz-paper.html",
+      "ver": 4
+    },
+    {
+      "id": "unit1-good-habits-paper",
+      "title": "Unit 1 Good habits",
+      "zh": "单元测试卷 · 好习惯",
+      "badge": "U1",
+      "date": "2026-11-05",
+      "path": "papers/unit1-good-habits-quiz-paper.html",
+      "ver": 4
+    }
+  ]
 }
