@@ -1,6 +1,15 @@
 {
  "papers": [
   {
+   "id": "unit6-getting-along-with-others-practice1",
+   "title": "Unit 6 Getting along with others",
+   "zh": "错题同类练习 · 阅读主旨与标题",
+   "badge": "练",
+   "date": "2026-12-12",
+   "path": "papers/unit6-getting-along-with-others-practice1.html",
+   "ver": 1
+  },
+  {
    "id": "unit6-getting-along-with-others-paper",
    "title": "Unit 6 Getting along with others",
    "zh": "单元测试卷 · 与人相处",
