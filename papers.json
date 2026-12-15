@@ -1,6 +1,15 @@
 {
   "papers": [
     {
+      "id": "unit8-we-love-festivals-paper",
+      "title": "Unit 8 We love festivals!",
+      "zh": "单元测试卷 · 我们爱节日",
+      "badge": "U8",
+      "date": "2026-12-15",
+      "path": "papers/unit8-we-love-festivals-quiz-paper.html",
+      "ver": 1
+    },
+    {
       "id": "final-exam-paper",
       "title": "五上英语期末考试卷",
       "zh": "期末考试卷",
