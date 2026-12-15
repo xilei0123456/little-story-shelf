@@ -1,6 +1,15 @@
 {
   "papers": [
     {
+      "id": "final-exam-paper",
+      "title": "五上英语期末考试卷",
+      "zh": "期末考试卷",
+      "badge": "末",
+      "date": "2026-12-15",
+      "path": "papers/final-exam-quiz-paper.html",
+      "ver": 1
+    },
+    {
       "id": "unit7-shopping-smart-paper",
       "title": "Unit 7 Shopping smart",
       "zh": "单元测试卷 · 聪明购物",
