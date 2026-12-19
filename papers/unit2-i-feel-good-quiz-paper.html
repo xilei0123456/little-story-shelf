@@ -52,7 +52,7 @@ h1{font-size:1.3rem;margin:8px 0 4px;color:#c2703d;text-align:center}
 <h1>📝 Unit 2 I feel good 单元测试卷</h1>
 <div class="sub">译林版五年级上册 · 听力13 + 单词辨音3 + 找不同类3 + 单项选择12 + 词形填空7 + 补全对话5 + 连词成句4 + 阅读理解10 = 共57题</div>
 <div id="timer">⏱ 00:00</div>
-<style>#toc{background:#fffdf7;border:2px solid #f0dfc0;border-radius:14px;padding:10px 12px;margin:10px auto;max-width:640px}#toc .toct{font-weight:bold;margin-bottom:6px}.tocrow{display:flex;justify-content:space-between;width:100%;background:#fff;border:1px solid #eee;border-radius:10px;padding:8px 10px;margin:4px 0;font-size:15px;cursor:pointer}.tocrow .tocn{color:#b08968}</style><div id="toc"><div class="toct">📖 目录（点一行，跳到那一部分）</div><button class="tocrow" onclick="jump(0)"><span>一、听力部分</span><span class="tocn">13 题 · 第 1–13 题</span></button><button class="tocrow" onclick="jump(13)"><span>二、单词辨音</span><span class="tocn">3 题 · 第 14–16 题</span></button><button class="tocrow" onclick="jump(16)"><span>三、找不同类</span><span class="tocn">3 题 · 第 17–19 题</span></button><button class="tocrow" onclick="jump(19)"><span>四、单项选择</span><span class="tocn">12 题 · 第 20–31 题</span></button><button class="tocrow" onclick="jump(31)"><span>五、用所给单词的适当形式填空</span><span class="tocn">7 题 · 第 32–38 题</span></button><button class="tocrow" onclick="jump(38)"><span>六、补全对话</span><span class="tocn">5 题 · 第 39–43 题</span></button><button class="tocrow" onclick="jump(43)"><span>七、连词成句</span><span class="tocn">4 题 · 第 44–47 题</span></button><button class="tocrow" onclick="jump(47)"><span>八、阅读理解</span><span class="tocn">10 题 · 第 48–57 题</span></button></div><div id="card"></div>
+<style>#toc{background:#fffdf7;border:2px solid #f0dfc0;border-radius:14px;padding:10px 12px;margin:10px auto;max-width:640px}#toc .toct{font-weight:bold;margin-bottom:6px}.tocrow{display:flex;justify-content:space-between;width:100%;background:#fff;border:1px solid #eee;border-radius:10px;padding:8px 10px;margin:4px 0;font-size:15px;cursor:pointer}.tocrow .tocn{color:#b08968}</style><div id="toc"><div class="toct">📖 目录（点一行，跳到那一部分）</div></div><div id="card"></div>
 <div id="nav">
 <button id="prev" onclick="goQ(-1)">← 上一题</button>
 <div id="pgnum"></div>
@@ -98,7 +98,7 @@ setInterval(function(){
 function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;}
 function playPassage(key){ au.src=PASSAGES[key].audio; au.play(); }
 function playQAudio(i){ au.src=QUIZ[i].audio; au.play(); }
-function isDone(i){ var a=ans[i]; if(a===null||a===undefined) return false; if(QUIZ[i].type==='order') return a.length>0; if(QUIZ[i].type==='fill') return String(a).trim().length>0; return true; }
+function isDone(i){ var a=ans[i]; if(a===null||a===undefined) return false; if(QUIZ[i].type==='order') return a.length===QUIZ[i].words.length; if(QUIZ[i].type==='fill') return String(a).trim().length>0; return true; }
 function render(){
   var q = QUIZ[qi], h = '';
   h += '<div class="sec">'+esc(q.sec)+' · 第 '+(qi+1)+' / '+QUIZ.length+' 题</div>';
@@ -163,7 +163,7 @@ function ktype(ch){ if(submitted) return; var v=(ans[qi]===null||ans[qi]===undef
 function kback(){ if(submitted) return; var v=(ans[qi]===null||ans[qi]===undefined)?'':String(ans[qi]); ans[qi]=v.slice(0,-1); fillShow(); }
 function kclear(){ if(submitted) return; ans[qi]=''; fillShow(); }
 function goQ(d){ var nq=qi+d; if(nq<0||nq>=QUIZ.length) return; qi=nq; render(); }
-function jump(i){ qi=i; render(); window.scrollTo(0,0); }
+function jump(i){ if(submitted) return; qi=i; render(); document.getElementById('card').scrollIntoView(); }
 function drawPal(){
   var h='';
   for(var i=0;i<QUIZ.length;i++){
@@ -212,6 +212,8 @@ function confirmSubmit(){
   bar.style.display = 'block';
 }
 function doSubmit(){
+  au.pause();
+  document.getElementById('toc').style.display='none';
   submitted=true; timerOn=false; saveState();
   var score=0; for(var i=0;i<QUIZ.length;i++) if(qCorrect(i)) score++;
   var n=QUIZ.length, pct=Math.round(score/n*100), stars='';
@@ -237,7 +239,18 @@ function doSubmit(){
   document.getElementById('timer').textContent+=' ⏹';
   window.scrollTo(0,0);
 }
+function drawToc(){
+  var rows = '';
+  for(var i=0, end; i<QUIZ.length; i=end){
+    end=i+1;
+    while(end<QUIZ.length && QUIZ[end].sec===QUIZ[i].sec) end++;
+    var range = (i+1) + (end>i+1 ? '–'+end : '');
+    rows += '<button class="tocrow" onclick="jump('+i+')"><span>'+esc(QUIZ[i].sec)+'</span><span class="tocn">'+(end-i)+' 题 · 第 '+range+' 题</span></button>';
+  }
+  document.getElementById('toc').insertAdjacentHTML('beforeend', rows);
+}
 loadState();
+drawToc();
 render();
 </script>
 
@@ -248,6 +261,7 @@ var PAPER_META = {id: "unit2-i-feel-good-paper", unit: "U2", title: "Unit 2 I fe
   if (typeof doSubmit !== 'function') return;
   var orig = doSubmit;
   window.doSubmit = function(){
+    if(submitted) return;
     orig();
     try {
       if (!(window.Shelf && Shelf.reportWrong)) return;
