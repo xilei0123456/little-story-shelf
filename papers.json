@@ -1,6 +1,17 @@
 {
   "papers": [
     {
+      "id": "final-exam-paper2",
+      "title": "五上英语期末考试卷（二）",
+      "zh": "期末考试卷 · 第二份",
+      "badge": "末",
+      "date": "2026-12-20",
+      "path": "papers/final-exam-quiz-paper2.html",
+      "ver": 1,
+      "grade": "五年级",
+      "term": "上册"
+    },
+    {
       "id": "wuxia-unit1-animal-friends-paper",
       "title": "五下 Unit 1 Our animal friends",
       "zh": "单元测试卷 · 我们的动物朋友",
